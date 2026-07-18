@@ -45,7 +45,7 @@
     "jest": "^28.0.0",
     "jest-dynalite": "^3.5.1",
     "prettier": "^2.6.2",
-    "serverless": "^3.0.0",
+    "serverless": "^4.39.0",
     "serverless-esbuild": "^1.30.0",
     "serverless-offline": "^8.0.0",
     "serverless-plugin-datadog": "^5.14.1",
